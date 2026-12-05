@@ -1,5 +1,11 @@
 # SRTLA Receiver (srtla_rec)
 
+> [!WARNING]
+> **OUTDATED — no longer maintained.** This project is superseded by
+> [OpenIRL Relay](https://github.com/OpenIRL/openirl-relay) and receives no further updates or security fixes.
+>
+> SRTLA is now built into the SRT library of OpenIRL Relay ([OpenIRL/srt](https://github.com/OpenIRL/srt)); a separate `srtla_rec` process is no longer needed.
+
 ## Overview
 
 srtla_rec is an SRT transport proxy with link aggregation. SRTLA is designed to transport [SRT](https://github.com/Haivision/srt/) traffic over multiple network links for capacity aggregation and redundancy. Traffic is balanced across the links by the SRTLA sender based on per-link feedback. The primary application is bonding mobile modems for live streaming.
